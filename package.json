@@ -1,0 +1,17 @@
+{
+  "name": "x-boost-blocker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Chrome extension that hides X/Twitter boost and promote-post prompts.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "validate": "npm test && npm run build && node scripts/validate-extension.mjs",
+    "verify:browser": "npm run build && node scripts/verify-extension-cdp.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1",
+    "jsdom": "^24.1.3"
+  }
+}
